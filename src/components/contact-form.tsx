@@ -2,7 +2,6 @@
 
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useForm } from 'react-hook-form';
-import * as z from 'zod';
 import { Button } from '@/components/ui/button';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { Input } from '@/components/ui/input';
@@ -10,36 +9,14 @@ import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
 import { Loader2 } from 'lucide-react';
 import { useState } from 'react';
-
-const formSchema = z.object({
-  name: z.string().min(2, {
-    message: 'Name must be at least 2 characters.',
-  }),
-  email: z.string().email({
-    message: 'Please enter a valid email address.',
-  }),
-  message: z.string().min(10, {
-    message: 'Message must be at least 10 characters.',
-  }),
-});
-
-type FormData = z.infer<typeof formSchema>;
-
-// Server action simulation
-async function submitContactForm(data: FormData): Promise<{ success: boolean; message: string }> {
-  'use server';
-  console.log('Form data received on server:', data);
-  // In a real application, you would process this data, e.g., send an email or save to a database.
-  await new Promise(resolve => setTimeout(resolve, 1000)); // Simulate network delay
-  return { success: true, message: 'Your message has been sent successfully!' };
-}
+import { contactFormSchema, submitContactForm, type ContactFormData } from '@/lib/actions';
 
 export default function ContactForm() {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const form = useForm<FormData>({
-    resolver: zodResolver(formSchema),
+  const form = useForm<ContactFormData>({
+    resolver: zodResolver(contactFormSchema),
     defaultValues: {
       name: '',
       email: '',
@@ -47,7 +24,7 @@ export default function ContactForm() {
     },
   });
 
-  async function onSubmit(values: FormData) {
+  async function onSubmit(values: ContactFormData) {
     setIsSubmitting(true);
     try {
       const result = await submitContactForm(values);
