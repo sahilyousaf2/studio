@@ -9,7 +9,8 @@ import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
 import { Loader2 } from 'lucide-react';
 import { useState } from 'react';
-import { contactFormSchema, submitContactForm, type ContactFormData } from '@/lib/actions';
+import { submitContactForm } from '@/lib/actions';
+import { contactFormSchema, type ContactFormData } from '@/lib/schemas';
 
 export default function ContactForm() {
   const { toast } = useToast();
