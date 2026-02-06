@@ -1,0 +1,111 @@
+import type { MenuItem, GalleryImage } from '@/lib/types';
+
+export const menuItems: MenuItem[] = [
+  {
+    id: 'burger-1',
+    name: 'The Gastronome Classic',
+    description: 'A juicy 1/3 lb beef patty with lettuce, tomato, onion, and our signature sauce on a brioche bun.',
+    price: 14.99,
+    category: 'Burgers',
+    imageId: 'menu-burger-classic',
+  },
+  {
+    id: 'burger-2',
+    name: 'Melted Cheddar Dream',
+    description: 'Our classic burger smothered in aged cheddar cheese, with pickles and caramelized onions.',
+    price: 15.99,
+    category: 'Burgers',
+    imageId: 'menu-burger-cheese',
+  },
+  {
+    id: 'burger-3',
+    name: 'Bacon Avocado Bliss',
+    description: 'Crispy bacon, fresh avocado, Swiss cheese, and a chipotle aioli make this a fan favorite.',
+    price: 16.99,
+    category: 'Burgers',
+    imageId: 'menu-burger-bacon',
+  },
+  {
+    id: 'pizza-1',
+    name: 'Margherita Rustica',
+    description: 'San Marzano tomatoes, fresh mozzarella, basil, and a drizzle of extra virgin olive oil.',
+    price: 18.99,
+    category: 'Pizzas',
+    imageId: 'menu-pizza-margherita',
+  },
+  {
+    id: 'pizza-2',
+    name: 'Spicy Pepperoni',
+    description: 'A generous layer of premium pepperoni, mozzarella, and a hint of chili flakes for a spicy kick.',
+    price: 20.99,
+    category: 'Pizzas',
+    imageId: 'menu-pizza-pepperoni',
+  },
+  {
+    id: 'pizza-3',
+    name: 'Garden Harvest',
+    description: 'A medley of fresh seasonal vegetables, including bell peppers, olives, onions, and mushrooms.',
+    price: 19.99,
+    category: 'Pizzas',
+    imageId: 'menu-pizza-veggie',
+  },
+  {
+    id: 'drink-1',
+    name: 'Classic Cola',
+    description: 'An ice-cold can of your favorite cola.',
+    price: 2.99,
+    category: 'Drinks',
+    imageId: 'menu-drink-coke',
+  },
+  {
+    id: 'drink-2',
+    name: 'Fresh Squeezed OJ',
+    description: 'Start your day or refresh your palate with our freshly squeezed orange juice.',
+    price: 4.99,
+    category: 'Drinks',
+    imageId: 'menu-drink-juice',
+  },
+  {
+    id: 'drink-3',
+    name: 'Mineral Water',
+    description: 'Still or sparkling mineral water to cleanse your palate.',
+    price: 3.99,
+    category: 'Drinks',
+    imageId: 'menu-drink-water',
+  },
+  {
+    id: 'deal-1',
+    name: 'Burger Combo',
+    description: 'Any burger of your choice with a side of our signature fries and a soft drink.',
+    price: 19.99,
+    category: 'Deals',
+    imageId: 'menu-deal-combo',
+  },
+  {
+    id: 'deal-2',
+    name: 'Family Pizza Night',
+    description: 'Two large pizzas of your choice and a 2-liter soft drink. Perfect for sharing.',
+    price: 35.99,
+    category: 'Deals',
+    imageId: 'menu-deal-family',
+  },
+];
+
+export const galleryImages: GalleryImage[] = [
+  { id: 'img-1', imageId: 'gallery-1', description: 'A beautifully plated dish' },
+  { id: 'img-2', imageId: 'gallery-2', description: 'The elegant dining area' },
+  { id: 'img-3', imageId: 'gallery-3', description: 'A close-up of a gourmet meal' },
+  { id: 'img-4', imageId: 'gallery-4', description: 'Craft cocktails at the bar' },
+  { id: 'img-5', imageId: 'gallery-5', description: 'The restaurant\'s charming exterior at dusk' },
+  { id: 'img-6', imageId: 'gallery-6', description: 'Friends enjoying a meal' },
+  { id: 'img-7', imageId: 'gallery-7', description: 'Another artistic food presentation' },
+  { id: 'img-8', imageId: 'gallery-8', description: 'A decadent chocolate dessert' },
+  { id: 'img-9', imageId: 'gallery-9', description: 'The bustling kitchen in action' },
+];
+
+export const menuCategories: { name: string; id: string }[] = [
+  { name: 'Burgers', id: 'burgers' },
+  { name: 'Pizzas', id: 'pizzas' },
+  { name: 'Drinks', id: 'drinks' },
+  { name: 'Deals', id: 'deals' },
+];

@@ -1,3 +1,154 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "home-hero",
+      "description": "Hero image for home page",
+      "imageUrl": "https://images.unsplash.com/photo-1675670579446-8692392f91dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxnb3VybWV0JTIwZm9vZHxlbnwwfHx8fDE3NzAzNDAwODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet food"
+    },
+    {
+      "id": "about-chef",
+      "description": "Image of a chef in the kitchen",
+      "imageUrl": "https://images.unsplash.com/photo-1681270496598-13c5365730c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGVmJTIwY29va2luZ3xlbnwwfHx8fDE3NzAzMTM3NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chef cooking"
+    },
+    {
+      "id": "about-kitchen",
+      "description": "Image of the restaurant kitchen",
+      "imageUrl": "https://images.unsplash.com/photo-1535850452425-140ee4a8dbae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZXN0YXVyYW50JTIwa2l0Y2hlbnxlbnwwfHx8fDE3NzAyOTAxMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant kitchen"
+    },
+    {
+      "id": "about-ambiance",
+      "description": "Image of the restaurant ambiance",
+      "imageUrl": "https://images.unsplash.com/photo-1667388968964-4aa652df0a9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzcwMzQ4MzU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "menu-burger-classic",
+      "description": "Classic beef burger",
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWVmJTIwYnVyZ2VyfGVufDB8fHx8MTc3MDI5MDEwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beef burger"
+    },
+    {
+      "id": "menu-burger-cheese",
+      "description": "Cheeseburger with extra cheese",
+      "imageUrl": "https://images.unsplash.com/photo-1600688640154-9619e002df30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaGVlc2VidXJnZXJ8ZW58MHx8fHwxNzcwMjQyMjY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cheeseburger"
+    },
+    {
+      "id": "menu-burger-bacon",
+      "description": "Bacon and avocado burger",
+      "imageUrl": "https://images.unsplash.com/photo-1724352476668-6cbd99da2d6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYWNvbiUyMGJ1cmdlcnxlbnwwfHx8fDE3NzAzMzk4OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bacon burger"
+    },
+    {
+      "id": "menu-pizza-margherita",
+      "description": "Classic Margherita pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1564936281291-294551497d81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzcwMzI4NDgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "menu-pizza-pepperoni",
+      "description": "Spicy pepperoni pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXBwZXJvbmklMjBwaXp6YXxlbnwwfHx8fDE3NzAzMzk4OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pepperoni pizza"
+    },
+    {
+      "id": "menu-pizza-veggie",
+      "description": "Garden vegetable pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1585238342024-78d387f4a707?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx2ZWdnaWUlMjBwaXp6YXxlbnwwfHx8fDE3NzAzMzk4OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "veggie pizza"
+    },
+    {
+      "id": "menu-drink-coke",
+      "description": "Icy cold Coca-cola",
+      "imageUrl": "https://images.unsplash.com/photo-1696739696228-eee49592ff07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb2RhJTIwY2FufGVufDB8fHx8MTc3MDI4MDUxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soda can"
+    },
+    {
+      "id": "menu-drink-juice",
+      "description": "Fresh orange juice",
+      "imageUrl": "https://images.unsplash.com/photo-1599360889420-da1afaba9edc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxvcmFuZ2UlMjBqdWljZXxlbnwwfHx8fDE3NzAzMzA0NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "orange juice"
+    },
+    {
+      "id": "menu-drink-water",
+      "description": "Bottled mineral water",
+      "imageUrl": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YXRlciUyMGJvdHRsZXxlbnwwfHx8fDE3NzAzNTUwNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water bottle"
+    },
+    {
+      "id": "menu-deal-combo",
+      "description": "Burger and fries combo deal",
+      "imageUrl": "https://images.unsplash.com/photo-1763689389824-dd2cea2e5772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtZWFsJTIwY29tYm98ZW58MHx8fHwxNzcwMjQyMjY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "meal combo"
+    },
+    {
+      "id": "menu-deal-family",
+      "description": "Family pizza night deal",
+      "imageUrl": "https://images.unsplash.com/photo-1576867757603-05b134ebc379?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYW1pbHklMjBtZWFsfGVufDB8fHx8MTc3MDI4NDc0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family meal"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A beautifully plated dish",
+      "imageUrl": "https://images.unsplash.com/photo-1618666185561-baed3459ff18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb29kJTIwcGxhdGV8ZW58MHx8fHwxNzcwMzM5MDU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food plate"
+    },
+    {
+      "id": "gallery-2",
+      "description": "The elegant dining area",
+      "imageUrl": "https://images.unsplash.com/photo-1667388969250-1c7220bf3f37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZXN0YXVyYW50JTIwZGluaW5nfGVufDB8fHx8MTc3MDM2NzgwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant dining"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A close-up of a gourmet meal",
+      "imageUrl": "https://images.unsplash.com/photo-1729673520849-263dbc8e0fc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbG9zZSUyMHVwJTIwZm9vZHxlbnwwfHx8fDE3NzAzNjc4MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "close up food"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Craft cocktails at the bar",
+      "imageUrl": "https://images.unsplash.com/photo-1605270012917-bf157c5a9541?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYXIlMjBkcmlua3N8ZW58MHx8fHwxNzcwMzY3ODA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bar drinks"
+    },
+    {
+      "id": "gallery-5",
+      "description": "The restaurant's charming exterior at dusk",
+      "imageUrl": "https://images.unsplash.com/photo-1523368749929-6b2bf370dbf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZXN0YXVyYW50JTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzcwMzY3ODAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant exterior"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Friends enjoying a meal",
+      "imageUrl": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMGN1c3RvbWVyc3xlbnwwfHx8fDE3NzAzNjc4MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy customers"
+    },
+    {
+      "id": "gallery-7",
+      "description": "Another artistic food presentation",
+      "imageUrl": "https://images.unsplash.com/photo-1684243841384-a0f4e9812099?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcnRpc3RpYyUyMGZvb2R8ZW58MHx8fHwxNzcwMzY3ODA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artistic food"
+    },
+    {
+      "id": "gallery-8",
+      "description": "A decadent chocolate dessert",
+      "imageUrl": "https://images.unsplash.com/photo-1673551494394-23b13e77e58b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZXNzZXJ0JTIwY2hvY29sYXRlfGVufDB8fHx8MTc3MDM2NzgwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dessert chocolate"
+    },
+    {
+      "id": "gallery-9",
+      "description": "The bustling kitchen in action",
+      "imageUrl": "https://images.unsplash.com/photo-1746039076843-35f8883646cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxidXN5JTIwa2l0Y2hlbnxlbnwwfHx8fDE3NzAzNjc4MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "busy kitchen"
+    },
+    {
+      "id": "contact-map",
+      "description": "Map showing restaurant location",
+      "imageUrl": "https://images.unsplash.com/photo-1581922819941-6ab31ab79afc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXR5JTIwbWFwfGVufDB8fHx8MTc3MDMyNzM5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    }
+  ]
 }
